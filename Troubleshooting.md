@@ -26,4 +26,4 @@ Later connections are quick.
 **No voice.** Check the voice button under the route's ×, the volume in Settings, and where the voice plays (press and
 hold the voice button).
 
-**Something else?** Write to [wtf@zolotarov.uk](mailto:wtf@zolotarov.uk) and quote the *Support code* from More › Settings.
+**Something else?** Write to [support@wtf-ai.uk](mailto:support@wtf-ai.uk) and quote the *Support code* from More › Settings.
